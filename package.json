@@ -1,0 +1,12 @@
+{
+  "name": "agri-chain",
+  "version": "1.0.0",
+  "description": "Blockchain Agricultural Supply Chain - MERN + Ganache",
+  "scripts": {
+    "install:all": "npm install --prefix smart-contracts && npm install --prefix backend && npm install --prefix frontend",
+    "deploy:contract": "npm run deploy --prefix smart-contracts",
+    "start:backend": "npm run dev --prefix backend",
+    "start:frontend": "npm start --prefix frontend",
+    "test:contracts": "npm test --prefix smart-contracts"
+  }
+}
